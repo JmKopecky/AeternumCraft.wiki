@@ -1,0 +1,1 @@
+Traits are per-player attributes that are stored in a capability. These values determine the percent of certain modifiers applied to the player. For example, strength would increase the amount of damage a player does by a given percent.
