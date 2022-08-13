@@ -1,4 +1,4 @@
-There are custom ores that have their own associated ingots. Each of these ingots can be used to craft their associated set of gear, which includes weapons, armor, and tools. Additionally, some ingots can be infused with each other to create an alloy. Only higher tier (rarer) ingots can be used as alloy ingots. 
+There are custom ores that have their own associated ingots. Each of these ingots can be used to craft their associated set of gear, which includes weapons, armor, and tools. Additionally, some ingots can be infused with each other to create an alloy. Only higher tier (rarer) ingots can be used with alloy ingots. 
 
 A list of all ingots can be found below:
 
@@ -7,7 +7,7 @@ A list of all ingots can be found below:
 * Energeticum (Alloy Ingot) (No gear)
 * Azulanite (Alloy Ingot) (Only on other alloy ingots)
 * Ventenium (Alloy Ingot) (Only on other alloy ingots)
-* Ruelanite
+* Ruelanite (Alloy Ingot) (Only Spaconium, Magiconium, and Energeticum)
 * Gentinium
 * Reclinite
 * Montenite
