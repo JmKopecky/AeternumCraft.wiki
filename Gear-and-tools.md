@@ -55,3 +55,26 @@ Energeticum: Damage and knockback
 Magiconium: Reach
 
 
+TOOLS: baseline of netherite tools
+
+Gentinium: can mine Montenite faster than netherite +10% durability
+
+Montenite: can mine reclinite faster than gentinium +20% durability
+
+Reclinite: can mine ruelanite Reclinite +25% durability
+
+Ruelanite: can mine ventinium and azulanite faster than Reclinite +30% durability
+
+Ventinium: can mine all ores faster than ruelanite +60% durability
+
+Azulanite: can mine all ores faster than ventinium + 40% durability
+
+Azulanite-Ventinium: can mine all ores faster than azulanite +100% durability
+
+Alloy items:
+
+Spaconium: movement speed
+
+Magiconium: Reach
+
+Energeticum: max health
