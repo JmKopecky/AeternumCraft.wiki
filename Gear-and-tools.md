@@ -1,1 +1,20 @@
 This page gives an overview of the properties of each type of gear, be it armor, tools, or weapons, along with how to obtain them.
+
+Montenite: One step better than Gentinium, has 10% better durability than netherite, plus one to all stats except knockback, which is still 1, adds 1 hp of max health per item.
+
+
+Reclinite: Better than montenite, has 20% more durability than netherite, plus 3 to all stats, knockback resistance is 0, adds 2 hp of max health per item.
+
+
+Gentinium: Low level gear, basically equal to netherite but without the fire protection, but can have alloys applied to it. Does have higher durability than netherite by 5%, no knockback resistance.
+
+
+Ruelanite: better than reclinite, 30% more durability than netherite, plus 4 to all stats, knockback resistance is 1. 3 hp of max health per item.
+
+
+Ventenium: 50% durability more than netherite, plus 5 to all stats, knockback resistance of 1. 5 hp of max health per item
+
+
+Azulanite: 40% durability than netherite, plus 6 to all stats, knockback resistance of 0, 4 max hp per item, plus 1 reach (attack and normal)
+
+
