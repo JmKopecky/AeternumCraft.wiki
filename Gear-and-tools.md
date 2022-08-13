@@ -1,0 +1,1 @@
+This page gives an overview of the properties of each type of gear, be it armor, tools, or weapons, along with how to obtain them.
