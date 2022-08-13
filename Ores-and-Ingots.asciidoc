@@ -14,3 +14,5 @@ A list of all ingots can be found below:
 
 This creates a total of 22 combinations of ingots.
 
+Information on the properties of these items can be found in the gear and tools page.
+
