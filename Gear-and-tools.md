@@ -1,5 +1,14 @@
 This page gives an overview of the properties of each type of gear, be it armor, tools, or weapons, along with how to obtain them.
 
+Spaconium: Movement bonuses
+
+Energeticum: Health and Damage bonuses
+
+Magiconium: Reach and knockback bonuses
+
+
+ARMORS:
+
 Montenite: One step better than Gentinium, has 10% better durability than netherite, plus one to all stats except knockback, which is still 1, adds 1 hp of max health per item.
 
 
@@ -16,5 +25,8 @@ Ventenium: 50% durability more than netherite, plus 5 to all stats, knockback re
 
 
 Azulanite: 40% durability than netherite, plus 6 to all stats, knockback resistance of 0, 4 max hp per item, plus 1 reach (attack and normal)
+
+
+Azulanite-Ventenium: Double durability of netherite, plus 10 to all stats, knockback resistance of 1, plus 1.5 reach, plus 10 hp per piece.
 
 
