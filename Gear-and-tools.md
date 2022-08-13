@@ -30,3 +30,28 @@ Azulanite: 40% durability than netherite, plus 6 to all stats, knockback resista
 Azulanite-Ventenium: Double durability of netherite, plus 10 to all stats, knockback resistance of 1, plus 1.5 reach, plus 10 hp per piece.
 
 
+SWORDS: Comparisons are against netherite
+
+Gentinium: 9 attack damage, +10% durability
+
+Montenite: 10 attack damage, +15% durability
+
+Reclinite: 12 attack damage, +20% durability
+
+Ruelanite: 15 attack damage, +30% durability
+
+Ventinium: 20 attack damage, +70% durability
+
+Azulanite: 18 attack damage, +50% durability +1 damage reach
+
+Azulanite-Ventinium: 25 attack damage, +150% durability, +1.5 damage reach
+
+Alloy effects:
+
+Spaconium: Attack speed and Movement speed
+
+Energeticum: Damage and knockback
+
+Magiconium: Reach
+
+
