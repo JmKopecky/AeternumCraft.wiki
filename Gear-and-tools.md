@@ -4,7 +4,7 @@ Spaconium: Movement bonuses
 
 Energeticum: Health and Damage bonuses
 
-Magiconium: Reach and knockback bonuses
+Magiconium: Reach and knockback bonuses, luck bonus.
 
 
 ARMORS:
@@ -52,7 +52,7 @@ Spaconium: Attack speed and Movement speed
 
 Energeticum: Damage and knockback
 
-Magiconium: Reach
+Magiconium: Reach and luck
 
 
 TOOLS: baseline of netherite tools
