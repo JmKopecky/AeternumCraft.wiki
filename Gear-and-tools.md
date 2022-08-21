@@ -1,11 +1,10 @@
 This page gives an overview of the properties of each type of gear, be it armor, tools, or weapons, along with how to obtain them.
 
-Spaconium: Movement bonuses
+Spaconium: Movement bonuses, gravity lowered, swim speed increased.
 
-Energeticum: Health and Damage bonuses
+Energeticum: Health and Damage bonuses, armor bonuses.
 
-Magiconium: Reach and knockback bonuses, luck bonus.
-
+Magiconium: Reach and knockback bonuses, luck bonus, step height.
 
 ARMORS:
 
@@ -15,7 +14,7 @@ Montenite: One step better than Gentinium, has 10% better durability than nether
 Reclinite: Better than montenite, has 20% more durability than netherite, plus 3 to all stats, knockback resistance is 0, adds 2 hp of max health per item.
 
 
-Gentinium: Low level gear, basically equal to netherite but without the fire protection, but can have alloys applied to it. Does have higher durability than netherite by 5%, no knockback resistance.
+Gentinium: Low level gear, basically equal to netherite but without the fire protection, Does have higher durability than netherite by 5%, no knockback resistance.
 
 
 Ruelanite: better than reclinite, 30% more durability than netherite, plus 4 to all stats, knockback resistance is 1. 3 hp of max health per item.
@@ -73,7 +72,7 @@ Azulanite-Ventinium: can mine all ores faster than azulanite +100% durability
 
 Alloy items:
 
-Spaconium: movement speed
+Spaconium: movement speed, gravity
 
 Magiconium: Reach
 
