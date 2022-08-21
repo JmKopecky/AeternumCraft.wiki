@@ -8,16 +8,16 @@ Magiconium: Reach and knockback bonuses, luck bonus, step height.
 
 ARMORS:
 
-Montenite: One step better than Gentinium, has 10% better durability than netherite, plus one to all stats except knockback, which is still 1, adds 1 hp of max health per item.
+Montenite: One step better than Gentinium, has 10% better durability than netherite, plus one to all stats except knockback, which is still 1, adds 2 hp of max health per item.
 
 
-Reclinite: Better than montenite, has 20% more durability than netherite, plus 3 to all stats, knockback resistance is 0, adds 2 hp of max health per item.
+Reclinite: Better than montenite, has 20% more durability than netherite, plus 3 to all stats, knockback resistance is 0, adds 3 hp of max health per item.
 
 
-Gentinium: Low level gear, basically equal to netherite but without the fire protection, Does have higher durability than netherite by 5%, no knockback resistance.
+Gentinium: Low level gear, basically equal to netherite but without the fire protection, Does have higher durability than netherite by 5%, no knockback resistance. adds 1 hp.
 
 
-Ruelanite: better than reclinite, 30% more durability than netherite, plus 4 to all stats, knockback resistance is 1. 3 hp of max health per item.
+Ruelanite: better than reclinite, 30% more durability than netherite, plus 4 to all stats, knockback resistance is 1. 4 hp of max health per item.
 
 
 Ventenium: 50% durability more than netherite, plus 5 to all stats, knockback resistance of 1. 5 hp of max health per item
