@@ -8,13 +8,13 @@ Magiconium: Reach and knockback bonuses, luck bonus, step height.
 
 ARMORS:
 
-Montenite: One step better than Gentinium, has 10% better durability than netherite, plus one to all stats except knockback, which is still 1, adds 2 hp of max health per item.
+Montenite: One step better than Gentinium, has 10% better durability than netherite, plus one to all stats except knockback, which is still 1, adds two hp of max health per item.
 
 
-Reclinite: Better than montenite, has 20% more durability than netherite, plus 3 to all stats, knockback resistance is 0, adds 3 hp of max health per item.
+Reclinite: Better than montenite, has 20% more durability than netherite, plus 3 to all stats, knockback resistance is 0, adds three hp of max health per item.
 
 
-Gentinium: Low level gear, basically equal to netherite but without the fire protection, Does have higher durability than netherite by 5%, no knockback resistance. adds 1 hp.
+Gentinium: Low-level gear, basically equal to netherite but without the fire protection, It Does have higher durability than netherite by 5%, with no knockback resistance. Adds one hp.
 
 
 Ruelanite: better than reclinite, 30% more durability than netherite, plus 4 to all stats, knockback resistance is 1. 4 hp of max health per item.
@@ -23,10 +23,10 @@ Ruelanite: better than reclinite, 30% more durability than netherite, plus 4 to 
 Ventenium: 50% durability more than netherite, plus 5 to all stats, knockback resistance of 1. 5 hp of max health per item
 
 
-Azulanite: 40% durability than netherite, plus 6 to all stats, knockback resistance of 0, 4 max hp per item, plus 1 reach (attack and normal)
+Azulanite: 40% durability than netherite, plus 6 to all stats, knockback resistance of 0, 4 max hp per item, plus one reach (attack and normal)
 
 
-Azulanite-Ventenium: Double durability of netherite, plus 10 to all stats, knockback resistance of 1, plus 1.5 reach, plus 10 hp per piece.
+Azulanite-Ventenium: Double durability of netherite, plus 10 to all stats, knockback resistance of 1, 1.5 reach, plus ten hp per piece.
 
 
 SWORDS: Comparisons are against netherite
