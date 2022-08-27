@@ -23,3 +23,6 @@ Focuses on electricity and similar things, lightning, and raw energy. High mana 
 Magic:
 More exotic element, focuses on more special use things. 
 
+
+Projectile based spells are fired as a projectile that is similar to an arrow. This projectile then proceeds to run the spell code of all components of the entire spell. This is done by having a class for each spell component, which each has a method to be run on use. This method is run by the projectile, for each component.
+
